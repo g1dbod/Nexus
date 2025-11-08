@@ -1,0 +1,167 @@
+{
+  "main": {
+    "id": "5324373015726ba8",
+    "type": "split",
+    "children": [
+      {
+        "id": "472a3cb63e85bbe4",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7e06e811be4a5b50",
+            "type": "leaf",
+            "state": {
+              "type": "start-page-view",
+              "state": {},
+              "icon": "home",
+              "title": "Start page"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "91a76444e031cb04",
+    "type": "split",
+    "children": [
+      {
+        "id": "fc7a67e340530517",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "73b74f64b1f0a557",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Файловый менеджер"
+            }
+          },
+          {
+            "id": "3d4efe47989be2ea",
+            "type": "leaf",
+            "state": {
+              "type": "trash-explorer",
+              "state": {},
+              "icon": "trash",
+              "title": "Trash explorer"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 372.5
+  },
+  "right": {
+    "id": "b80d99bdc9dddfaa",
+    "type": "split",
+    "children": [
+      {
+        "id": "24c7437e09561960",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a403f81efc266232",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "02-Areas/Linux/Контейнеризация и оркестрация/Docker Swarm - оркестратор контейнеров.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Структура Docker Swarm - оркестратор контейнеров"
+            }
+          },
+          {
+            "id": "7b9445aeb6497e36",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Все свойства"
+            }
+          },
+          {
+            "id": "781b69fd99ec95a2",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "graph:Граф": false,
+      "canvas:Создать новый холст": false,
+      "templates:Вставить шаблон": false,
+      "command-palette:Открыть палитру команд": true,
+      "obsidian-trash-explorer:Open trash explorer": true,
+      "start-page:Open start page": true,
+      "bases:Создать новую базу": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "73b74f64b1f0a557",
+  "lastOpenFiles": [
+    "02-Areas/Linux/Системное администрирование/Пользователи и группы в Linux.md",
+    "02-Areas/Linux/Системное администрирование/Системное администрирование.md",
+    "02-Areas/Linux/Linux.md",
+    "02-Areas/02-Areas.md",
+    "02-Areas/Linux/Базы данных/Базы данных.md",
+    "02-Areas/Linux/Базы данных/PostgreSQL - система управления базами данных.md",
+    "01-Projects/OblivionNet Server/Teamspeak сервер.md",
+    "01-Projects/OblivionNet Server/OblivionNet Server.md",
+    "01-Projects/01-Projects.md",
+    "02-Areas/Linux/Контейнеризация и оркестрация/Kubernetes - оркестрация контейнеров.md",
+    "02-Areas/Linux/Контейнеризация и оркестрация/Docker Swarm - оркестратор контейнеров.md",
+    "02-Areas/Linux/Контейнеризация и оркестрация/Docker Compose - оркестрация многоконтейнерных приложений.md",
+    "02-Areas/Linux/Контейнеризация и оркестрация/Docker - контейнеризация приложений.md",
+    "02-Areas/Linux/Системы управления версиями/Git - система контроля версий.md",
+    "99-Other/99-Other.md",
+    "04-Archive/04-Archive.md",
+    "03-Resources/03-Resources.md",
+    "02-Areas/Linux/Высокая доступность и кластеры/Patroni - управление высокодоступными кластерами PostgreSQL.md",
+    "02-Areas/Linux/Высокая доступность и кластеры/Высокая доступность и кластеры.md",
+    "Без названия.base",
+    "Untitled.md",
+    "02-Areas/Linux/Сетевая диагностика и мониторинг/Сетевая диагностика и мониторинг.md",
+    "02-Areas/Linux/Сетевая диагностика и мониторинг/tracepath & traceroute - трассировка сетевых маршрутов.md",
+    "02-Areas/Linux/Сетевая диагностика и мониторинг/netstat & ss - мониторинг сетевых соединений.md",
+    "02-Areas/Linux/Сетевая диагностика и мониторинг/MTR - комплексная диагностика сетевых маршрутов.md",
+    "02-Areas/Linux/Безопасность/Безопасность.md",
+    "02-Areas/Linux/Контейнеризация и оркестрация/Контейнеризация и оркестрация.md",
+    "04-Archive",
+    "01-Projects/Oblivion",
+    "02-Areas/Linux/Системное администрирование",
+    "02-Areas/Linux/Базы данных",
+    "02-Areas/Linux/Сетевая диагностика и мониторинг",
+    "02-Areas/Linux/Web-серверы и HTTP",
+    "02-Areas/Linux/Высокая доступность и кластеры",
+    "02-Areas/Linux/Безопасность",
+    "02-Areas/Linux/Системы управления версиями"
+  ]
+}

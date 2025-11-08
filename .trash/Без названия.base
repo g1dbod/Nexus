@@ -1,0 +1,9 @@
+views:
+  - type: table
+    name: Таблица
+    order:
+      - file.name
+      - file.folder
+  - type: cards
+    name: представление
+    imageFit: ""

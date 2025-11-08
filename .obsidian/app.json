@@ -1,0 +1,11 @@
+{
+  "readableLineLength": false,
+  "showLineNumber": true,
+  "trashOption": "local",
+  "alwaysUpdateLinks": true,
+  "newFileLocation": "current",
+  "newLinkFormat": "absolute",
+  "useMarkdownLinks": true,
+  "attachmentFolderPath": "./_files",
+  "defaultViewMode": "preview"
+}

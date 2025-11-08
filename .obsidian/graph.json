@@ -1,0 +1,51 @@
+{
+  "collapse-filter": true,
+  "search": "",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "path:01-Projects  ",
+      "color": {
+        "a": 1,
+        "rgb": 15496984
+      }
+    },
+    {
+      "query": "path:02-Areas  ",
+      "color": {
+        "a": 1,
+        "rgb": 3720486
+      }
+    },
+    {
+      "query": "path:03-Privats  ",
+      "color": {
+        "a": 1,
+        "rgb": 10965728
+      }
+    },
+    {
+      "query": "path:99-Other  ",
+      "color": {
+        "a": 1,
+        "rgb": 14701235
+      }
+    }
+  ],
+  "collapse-display": true,
+  "showArrow": false,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 1,
+  "lineSizeMultiplier": 1,
+  "collapse-forces": false,
+  "centerStrength": 0.518713248970312,
+  "repelStrength": 13.2291666666667,
+  "linkStrength": 1,
+  "linkDistance": 250,
+  "scale": 0.36288736930120985,
+  "close": true
+}

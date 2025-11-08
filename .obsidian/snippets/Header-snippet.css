@@ -1,0 +1,94 @@
+.inline-title {
+    --title-color: linear-gradient(to right, #f70808 0%, #f4f80b 33%, #00fff2 66%, #0004ff 100%);
+    text-align: center;
+    background-image: var(--title-color);
+    border-image: var(--title-color) 100% 1;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    border-bottom: 2px solid;
+    border-radius: 2px;
+    /* text-transform: uppercase; */
+    text-shadow: 2px 2px 2px rgba(0, 0, 0, 0.233);
+}
+
+/* .HyperMD-header-1, .markdown-rendered h1{
+    --head-color: #fc0202;
+    color: var(--head-color);
+    font-weight: bold;
+    border-bottom: 2px solid;
+    border-radius: 2px;
+    border-image: 
+    linear-gradient(
+      to right, 
+      var(--head-color), 
+      transparent
+    ) 100% 1;
+    font-size: 2.1em;
+}
+.HyperMD-header-2, .markdown-rendered h2 {
+    --head-color: #fc9802;
+    color: var(--head-color);
+    font-weight: bold;
+    border-bottom: 2px solid;
+    border-radius: 2px;
+    border-image: 
+    linear-gradient(
+      to right, 
+      var(--head-color), 
+      transparent
+    ) 100% 1;
+    font-size: 1.9em;
+}.HyperMD-header-3, .markdown-rendered h3 {
+    --head-color: #92bb00;
+    color: var(--head-color);
+    font-weight: bold;
+    border-bottom: 2px solid;
+    border-radius: 2px;
+    border-image: 
+    linear-gradient(
+      to right, 
+      var(--head-color), 
+      transparent
+    ) 100% 1;
+    font-size: 1.7em;
+}.HyperMD-header-4, .markdown-rendered h4 {
+    --head-color: #00b83d;
+    color: var(--head-color);
+    font-weight: bold;
+    border-bottom: 2px solid;
+    border-radius: 2px;
+    border-image: 
+    linear-gradient(
+      to right, 
+      var(--head-color), 
+      transparent
+    ) 100% 1;
+    font-size: 1.5em;
+}.HyperMD-header-5, .markdown-rendered h5 {
+    --head-color: #0298fc;
+    color: var(--head-color);
+    font-weight: bold;
+    border-bottom: 2px solid;
+    border-radius: 2px;
+    border-image: 
+    linear-gradient(
+      to right, 
+      var(--head-color), 
+      transparent
+    ) 100% 1;
+    font-size: 1.3em;
+}.HyperMD-header-6, .markdown-rendered h6 {
+    --head-color: #8b44ff;
+    color: var(--head-color);
+    font-weight: bold;
+    border-bottom: 2px solid;
+    border-radius: 2px;
+    border-image: 
+    linear-gradient(
+      to right, 
+      var(--head-color), 
+      transparent
+    ) 100% 1;
+    font-size: 1.1em;
+} */

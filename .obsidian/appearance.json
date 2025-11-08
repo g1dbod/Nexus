@@ -1,0 +1,12 @@
+{
+  "showRibbon": true,
+  "baseFontSize": 16,
+  "nativeMenus": true,
+  "cssTheme": "Minimal",
+  "accentColor": "#38dbf0",
+  "enabledCssSnippets": [
+    "Header-snippet",
+    "Table-snippet",
+    "navigation-notes"
+  ]
+}

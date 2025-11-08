@@ -1,0 +1,36 @@
+.table .el-table {
+    width: 100%;
+}
+
+.table .el-table  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1em 0;
+    
+}
+
+.table .el-table table thead tr th {
+    cursor: default;
+    background-color: var(--background-table-rows);
+}
+
+.table .el-table table th,
+.table .el-table table td {
+    padding: 8px 12px;
+    border: 1px solid var(--background-modifier-border);
+    text-align: left;
+    font-size: 1.7rem;
+}
+
+.table .el-table table th {
+    background-color: var(--background-secondary);
+    font-weight: 600;
+}
+
+/* .home .el-table table tr:nth-child(even) {
+    background-color: var(--background-secondary-alt);
+} */
+
+.table .el-table table tbody tr:hover {
+    background-color: var(--background-modifier-hover);
+}
